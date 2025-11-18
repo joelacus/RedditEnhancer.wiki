@@ -37,7 +37,7 @@ Time Expressions:
 |z|The milliseconds without leading zeroes (0 to 999).|
 |zzz|The milliseconds with leading zeroes (000 to 999).|
 |AP|Use AM/PM display. AP will be replaced by either "AM" or "PM".|
-|ap|Yse am/pm display. ap will be replaced by either "am" or "pm".|
+|ap|Use am/pm display. ap will be replaced by either "am" or "pm".|
 |t|Include a time-zone indicator.|
 
 Other characters can be used to separate expressions. For example, "dd-mm-yy" would create "05-11-25".
